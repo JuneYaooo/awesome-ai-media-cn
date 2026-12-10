@@ -169,6 +169,7 @@
 | [AI-Media2Doc](https://github.com/hanshuaikang/AI-Media2Doc) | ![](https://img.shields.io/github/stars/hanshuaikang/AI-Media2Doc?style=flat-square) | ✅ 直接可用 | 一键把音视频转成小红书/公众号/知识笔记/思维导图/总结/字幕，并支持智能截图插图 |
 | [Douyin-full-stack-summarizer](https://github.com/skepty2333/Douyin-full-stack-summarizer) | ![](https://img.shields.io/github/stars/skepty2333/Douyin-full-stack-summarizer?style=flat-square) | ✅ 直接可用 | 将抖音视频转化为结构化的深度学习笔记，并沉淀为可被 MCP 调用的 SQL 知识库，实现视频内容的结构化知识管理。 |
 | [Knovum](https://github.com/madebyzan/knovum) | ![](https://img.shields.io/github/stars/madebyzan/knovum?style=flat-square) | ✅ 直接可用 | 桌面端的视频与录音整理工作空间，转写带时间戳并区分说话人，追问的回答能跳回原片那一刻，整理完直接产出带字幕的内容 |
+| [linkdigest-mcp](https://github.com/jcaiagent7143-ui/linkdigest-mcp) | ![](https://img.shields.io/github/stars/jcaiagent7143-ui/linkdigest-mcp?style=flat-square) | ✅ 直接可用 | 把抖音、小红书、B站、快手、微博、公众号链接读成文字（带时间的语音转写、画面文字、图片文字），给 Claude Code / Cursor 等 Agent 用的 MCP Server、Python SDK 与 Skills；开源部分是客户端，读取走付费的托管服务 [LinkDigest](https://linkdigest.dev/?ref=github-ai-media-cn)（注册送 5 积分，¥9.9 / 50 积分起） |
 
 ## AI 数字人
 
