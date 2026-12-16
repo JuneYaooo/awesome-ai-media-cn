@@ -99,6 +99,7 @@
 | [Y2A-Auto](https://github.com/fqscfqj/Y2A-Auto) | ![](https://img.shields.io/github/stars/fqscfqj/Y2A-Auto?style=flat-square) | ✅ 直接可用 | YouTube 到 AcFun 和 Bilibili 自动化搬运工具，支持 AI 翻译、字幕生成、内容审核、智能监控。 |
 | [MultiPost-Extension](https://github.com/leaperone/MultiPost-Extension) | ![](https://img.shields.io/github/stars/leaperone/MultiPost-Extension?style=flat-square) | ✅ 直接可用 | 浏览器扩展，一键发布内容到多个社媒平台，支持知乎、CSDN、掘金、公众号、小红书、抖音等多渠道同步分发。 |
 | [liying_ai](https://github.com/liying-main/liying_ai) | ![](https://img.shields.io/github/stars/liying-main/liying_ai?style=flat-square) | ⚠️ 部分可用 | 厉影 AI 短视频智能体，深度融合云端算力调度、NLP、TTS、数字人驱动、视频剪辑与多平台分发能力，一键生成短视频。 |
+| [seedtopic-mcp](https://github.com/Pocketaigc/seedtopic-mcp) | ![](https://img.shields.io/github/stars/Pocketaigc/seedtopic-mcp?style=flat-square) | ✅ 直接可用 | 零第三方依赖 Python 3.10+ 开源 MCP Server（MIT，v0.1.0，7 项工具）—— 接入 Claude Desktop / Cursor / Codex，调用 SeedTopic（https://seedtopic.com/en/home ）OpenAPI 3.1 执行免费 Reddit 版规/Flair 预检、删帖风险评估与带登出态可见性核验的合规发帖/评论工作流 |
 
 ## 社媒爬虫与竞品分析
 
