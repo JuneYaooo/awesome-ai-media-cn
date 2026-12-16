@@ -183,6 +183,7 @@
 |------|-------|------|
 | [Remotion](https://github.com/remotion-dev/remotion) | ![](https://img.shields.io/github/stars/remotion-dev/remotion?style=flat-square) | 用 React 写视频 — 支持服务端渲染和 AWS Lambda 批量生成 |
 | [HyperFrames](https://github.com/heygen-com/hyperframes) | ![](https://img.shields.io/github/stars/heygen-com/hyperframes?style=flat-square) | 用 HTML、CSS 和 JS 动画写视频 — 在无头 Chrome 中逐帧渲染、FFmpeg 编码成 MP4，附带 CLI 和给 Claude Code、Codex 等编程 Agent 用的 Skills（Apache 2.0） |
+| [GenMagic (n8n / MCP / Video API)](https://genmagic.co/developers) | - | 开源 n8n 社区节点 (`n8n-nodes-genmagic`)、远程 MCP 服务与 OpenAI 兼容视频 API，按次计费调用 Seedance 2.5、Veo 3.1、Wan 3.0、Hailuo 3 与 Google Lyria 4（支持 Agent / 自动化工作流批量出片） |
 
 ## 视频编辑库
 
