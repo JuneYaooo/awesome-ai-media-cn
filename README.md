@@ -76,6 +76,7 @@
 | [doubao-seedance-ttv-itv](https://github.com/wwwzhouhui/doubao-seedance-ttv-itv) | ![](https://img.shields.io/github/stars/wwwzhouhui/doubao-seedance-ttv-itv?style=flat-square) | 豆包 Seedance 1.5 Pro 视频生成工具，支持文生视频和图生视频，提供 Gradio Web UI 和 RESTful API。 |
 | [daihuo-jianshou](https://github.com/xixihhhh/daihuo-jianshou) | ![](https://img.shields.io/github/stars/xixihhhh/daihuo-jianshou?style=flat-square) | AI 电商带货视频生成工具 — 上传商品图自动生成抖音/快手/小红书带货短视频，AI 脚本+生图+合成一条龙，支持 Seedance 2.0 / GPT Image 2 / Kling 3.0 / Veo 3 等模型。 |
 | [video-clipforge](https://github.com/Johnson-Jia/video-clipforge) | ![](https://img.shields.io/github/stars/Johnson-Jia/video-clipforge?style=flat-square) | AI 驱动的短视频制作系统。给它一个想法，它帮你写稿、配音、做画面、出成片。9 阶段 DAG 管线 + 自进化评分，支持每日自动执行。基于 Claude Code + HyperFrames。 |
+| [ShortDeck](https://github.com/chenwr727/ShortDeck) | ![](https://img.shields.io/github/stars/chenwr727/ShortDeck?style=flat-square) | 链接进，成片出：把文章变成可直接发布的 1080×1920 竖屏口播视频。AI 写稿、Edge 免费配音、自动匹配素材，剧本与素材/版式两处人工确认。Windows 免安装，内置 ffmpeg，无需 GPU。 | Turn any article URL into a publish-ready vertical video with AI script, free TTS, auto fo... |
 
 ## 自媒体运营工具
 
