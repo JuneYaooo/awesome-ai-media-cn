@@ -181,6 +181,7 @@
 
 | 项目 | Stars | 说明 |
 |------|-------|------|
+| [Vidovo](https://github.com/roy-tong/Vidovo) | ![](https://img.shields.io/github/stars/roy-tong/Vidovo?style=flat-square) | 开源 AI 空间摄影与 360° 全景视频剪辑 CLI/MCP — 将全景素材转为可编辑的剪映/CapCut、Premiere Pro、DaVinci Resolve 与 OpenTimelineIO 工程及重构图 MP4（MIT） |
 | [Remotion](https://github.com/remotion-dev/remotion) | ![](https://img.shields.io/github/stars/remotion-dev/remotion?style=flat-square) | 用 React 写视频 — 支持服务端渲染和 AWS Lambda 批量生成 |
 | [HyperFrames](https://github.com/heygen-com/hyperframes) | ![](https://img.shields.io/github/stars/heygen-com/hyperframes?style=flat-square) | 用 HTML、CSS 和 JS 动画写视频 — 在无头 Chrome 中逐帧渲染、FFmpeg 编码成 MP4，附带 CLI 和给 Claude Code、Codex 等编程 Agent 用的 Skills（Apache 2.0） |
 
