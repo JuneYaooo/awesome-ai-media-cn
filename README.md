@@ -143,6 +143,7 @@
 | [jav-sub](https://github.com/jaykwok/jav-sub) | ![](https://img.shields.io/github/stars/jaykwok/jav-sub?style=flat-square) | 为日语视频一键生成日文、中文或双语 SRT 字幕。默认内置本地翻译（Hy-MT3-7B Q4 + CUDA llama.cpp）开箱即用，支持 Qwen3-ASR 识别、字词级时间轴对齐、OpenAI 兼容 API 与在线一键升级，适用于 Windows + NVIDIA 显卡。 |
 | [SoloPup Subtitle Studio](https://github.com/OakcoderX/solopup-subtitle-studio) | ![](https://img.shields.io/github/stars/OakcoderX/solopup-subtitle-studio?style=flat-square) | ⚠️ 部分可用 | MIT 本地字幕审校，支持 SDH、中英逐屏对照、SRT/ITT 分轨导出；已有双 SRT 审校无需 AI 账号，云端处理可选且可能收费。macOS 已本地验证。 |
 | [ASR Transcriber](https://github.com/Yang-YTY123/asr-transcriber) | ![](https://img.shields.io/github/stars/Yang-YTY123/asr-transcriber?style=flat-square) | ✅ 直接可用 | Windows 桌面离线转写：拖入音视频输出文本与 SRT，内置 Qwen3-ASR / faster-whisper 双引擎，中英双语界面。 |
+| [ReMynd](https://remyndai.com) | - | - | 为你的 Mac 和 AI Agent 打造的本地照相记忆桌面应用。 |
 
 ## AI 短剧生成
 
