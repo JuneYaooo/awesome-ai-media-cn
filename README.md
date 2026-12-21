@@ -183,6 +183,7 @@
 |------|-------|------|
 | [Remotion](https://github.com/remotion-dev/remotion) | ![](https://img.shields.io/github/stars/remotion-dev/remotion?style=flat-square) | 用 React 写视频 — 支持服务端渲染和 AWS Lambda 批量生成 |
 | [HyperFrames](https://github.com/heygen-com/hyperframes) | ![](https://img.shields.io/github/stars/heygen-com/hyperframes?style=flat-square) | 用 HTML、CSS 和 JS 动画写视频 — 在无头 Chrome 中逐帧渲染、FFmpeg 编码成 MP4，附带 CLI 和给 Claude Code、Codex 等编程 Agent 用的 Skills（Apache 2.0） |
+| [Maestro MCP](https://github.com/AceDataCloud/MaestroMCP) | ![](https://img.shields.io/github/stars/AceDataCloud/MaestroMCP?style=flat-square) | 用简报生成带旁白和字幕的成片，并用原任务 ID 查回输出。MCP 适配器采用 MIT 许可，视频由按量计费 API 渲染。 |
 
 ## 视频编辑库
 
