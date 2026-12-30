@@ -99,6 +99,7 @@
 | [Y2A-Auto](https://github.com/fqscfqj/Y2A-Auto) | ![](https://img.shields.io/github/stars/fqscfqj/Y2A-Auto?style=flat-square) | ✅ 直接可用 | YouTube 到 AcFun 和 Bilibili 自动化搬运工具，支持 AI 翻译、字幕生成、内容审核、智能监控。 |
 | [MultiPost-Extension](https://github.com/leaperone/MultiPost-Extension) | ![](https://img.shields.io/github/stars/leaperone/MultiPost-Extension?style=flat-square) | ✅ 直接可用 | 浏览器扩展，一键发布内容到多个社媒平台，支持知乎、CSDN、掘金、公众号、小红书、抖音等多渠道同步分发。 |
 | [liying_ai](https://github.com/liying-main/liying_ai) | ![](https://img.shields.io/github/stars/liying-main/liying_ai?style=flat-square) | ⚠️ 部分可用 | 厉影 AI 短视频智能体，深度融合云端算力调度、NLP、TTS、数字人驱动、视频剪辑与多平台分发能力，一键生成短视频。 |
+| [ecommerce-image-video-preflight-checklist](https://github.com/ApexerAI/ecommerce-image-video-preflight-checklist) | ![](https://img.shields.io/github/stars/ApexerAI/ecommerce-image-video-preflight-checklist?style=flat-square) | ✅ 直接可用 | MIT 开源电商商品图与 9:16 带货短视频上架前预检清单及 4 份 Agent Skills（涵盖 16:9→9:16 安全区防小字模糊、白底检边、sRGB/EXIF/XMP 合规核验与纯前端零上传检查流程） |
 
 ## 社媒爬虫与竞品分析
 
