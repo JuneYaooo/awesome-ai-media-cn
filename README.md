@@ -171,6 +171,7 @@
 | [AI-Media2Doc](https://github.com/hanshuaikang/AI-Media2Doc) | ![](https://img.shields.io/github/stars/hanshuaikang/AI-Media2Doc?style=flat-square) | ✅ 直接可用 | 一键把音视频转成小红书/公众号/知识笔记/思维导图/总结/字幕，并支持智能截图插图 |
 | [Douyin-full-stack-summarizer](https://github.com/skepty2333/Douyin-full-stack-summarizer) | ![](https://img.shields.io/github/stars/skepty2333/Douyin-full-stack-summarizer?style=flat-square) | ✅ 直接可用 | 将抖音视频转化为结构化的深度学习笔记，并沉淀为可被 MCP 调用的 SQL 知识库，实现视频内容的结构化知识管理。 |
 | [Knovum](https://github.com/madebyzan/knovum) | ![](https://img.shields.io/github/stars/madebyzan/knovum?style=flat-square) | ✅ 直接可用 | 桌面端的视频与录音整理工作空间，转写带时间戳并区分说话人，追问的回答能跳回原片那一刻，整理完直接产出带字幕的内容 |
+| [囤囤鼠 Nuttle](https://github.com/shiyue1250/nuttle) | ![](https://img.shields.io/github/stars/shiyue1250/nuttle?style=flat-square) | ✅ 直接可用 | 本地优先的桌面应用（macOS / Windows）—— 把看过的视频、直播和评论收进本机资料库，直播出整场转写与汇总，结论能点回原话，可用本机模型转写，支持 MCP |
 
 ## AI 数字人
 
