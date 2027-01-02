@@ -185,6 +185,7 @@
 |------|-------|------|
 | [Remotion](https://github.com/remotion-dev/remotion) | ![](https://img.shields.io/github/stars/remotion-dev/remotion?style=flat-square) | 用 React 写视频 — 支持服务端渲染和 AWS Lambda 批量生成 |
 | [HyperFrames](https://github.com/heygen-com/hyperframes) | ![](https://img.shields.io/github/stars/heygen-com/hyperframes?style=flat-square) | 用 HTML、CSS 和 JS 动画写视频 — 在无头 Chrome 中逐帧渲染、FFmpeg 编码成 MP4，附带 CLI 和给 Claude Code、Codex 等编程 Agent 用的 Skills（Apache 2.0） |
+| [repo-to-video](https://github.com/lingozhi/repo-to-video) | ![](https://img.shields.io/github/stars/lingozhi/repo-to-video?style=flat-square) | 零依赖 Python CLI 与 Agent Skill（MIT）— 从仓库 `README.md` 离线免费（`--dry-run`）生成 3×5 秒快切发布视频分镜 JSON，可选按秒调用云端出片并自动用 FFmpeg 合成 `<5 MB` 配音 `launch.mp4`，支持 Claude Code、Codex、Gemini CLI、Cursor |
 
 ## 视频编辑库
 
